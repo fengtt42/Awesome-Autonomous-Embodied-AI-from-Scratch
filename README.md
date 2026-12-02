@@ -85,6 +85,7 @@ Besides the wonderful papers we list above, we are very happy to announce that o
 
 
 ## Other Related Repos
+[Awesome Embodied AI](https://github.com/fendouai/awesome-embodied-ai),
 [Awesome-World-Model](https://github.com/LMD0311/Awesome-World-Model),
 [Awesome-World-Models-for-AD ](https://github.com/zhanghm1995/awesome-world-models-for-AD?tab=readme-ov-file#Table-of-Content),
 [World models paper list from Shanghai AI lab](https://github.com/OpenDriveLab/End-to-end-Autonomous-Driving/blob/main/papers.md#world-model--model-based-rl),
